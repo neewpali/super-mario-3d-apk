@@ -1,0 +1,11 @@
+{
+  "appId": "com.neewpali.supermario3d",
+  "appName": "Super Mario 3D World",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0f172a",
+    "allowMixedContent": true,
+    "captureInput": true
+  }
+}
